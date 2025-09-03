@@ -1,0 +1,6 @@
+# Python-generated files
+__pycache__/
+mlp_model.keras
+uv.lock
+# Virtual environments
+.venv
